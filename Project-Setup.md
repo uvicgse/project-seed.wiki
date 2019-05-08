@@ -48,7 +48,7 @@ Run
 When the application runs, the sign-in page will show.  Type in your GitHub credentials to see if it signs you in.
 Your local repo knows about your remote repo, and your remote repo knows about the original (Kelly’s) repo.  But your local repo doesn’t know about Kelly’s repo.  So in your git terminal, please do:
 ```
-git remote add upstream git@github.com:kblincoe/VisualGit_SE701_2019_3.git
+git remote add upstream git@github.com:uvicgse/project-seed.git
 ```
 You can get the repo link by visiting Kelly’s repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
 Now do git remote -v and you should see listed somewhere.
@@ -65,6 +65,6 @@ When you one to merge something into Kelly’s master, you need to go to your fo
 
 Over time, other people’s work gets merged into Kelly’s repo (upstream).  You will want to regularly update your local repo (your computer) with these changes, and then also update your fork (your remote repo) with these changes.
 
-To do this, read this https://github.com/softeng-701/VisualGit_Victoria/wiki/Updating-Your-Repo-With-Changes
+To do this, read this https://github.com/uvicgse/project-seed/wiki/Updating-Your-Repo-With-Changes
 
 Trouble shooting and the setup of this project was done by Benny and Zain
