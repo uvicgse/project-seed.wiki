@@ -1,4 +1,4 @@
-Welcome to the VisualGit_Victoria wiki!
+Welcome to the VisualGit Project Repo!
 
 Any configuration/troubleshooting problems should be here.
 
