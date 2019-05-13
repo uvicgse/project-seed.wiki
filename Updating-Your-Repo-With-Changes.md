@@ -1,15 +1,15 @@
 Open up your Git terminal
-If you haven’t already, add Kelly’s repo as a remote:
+If you haven’t already, add the original repo as a remote (uvicgse/project-seed):
 git remote add upstream <repo link here>
 
-NOTE:  You can get the repo link by visiting Kelly’s repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
+NOTE:  You can get the repo link by visiting the original repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
 
 Then, do this:
 ```
 git checkout master
 git pull upstream master
 ```
-This will pull the changes from Kelly’s remote repo into your local repo.
+This will pull the changes from the original remote repo into your local repo.
 
 Then do this:
 ```
