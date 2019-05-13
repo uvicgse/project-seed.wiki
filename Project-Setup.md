@@ -27,7 +27,7 @@ Now check your node version by doing “node -v”, it should be 6.11
 
 Log into GitHub and find the project-seed repo, uvicgse/project-seed (which you should have been added to, provided you filled out the UPI form and accepted the GitHub invite in the email).
 
-Fork repo by going to project-seed repo and clicking “Fork” (top-right)
+Fork repo by going to the uvicgse/project-seed repo and clicking “Fork” (top-right)
 
 You should be automatically directed to your fork of the repo.
 
@@ -46,24 +46,24 @@ Run
 Run 
 ```npm start```
 When the application runs, the sign-in page will show.  Type in your GitHub credentials to see if it signs you in.
-Your local repo knows about your remote repo, and your remote repo knows about the original repo.  But your local repo doesn’t know about the original repo.  So in your git terminal, please do:
+Your local repo knows about your remote repo, and your remote repo knows about the original repo.  But your local repo doesn’t know about the uvicgse/project-seed repo.  So in your git terminal, please do:
 ```
 git remote add upstream git@github.com:uvicgse/project-seed.git
 ```
-You can get the repo link by visiting the original repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
+You can get the repo link by visiting the uvicgse/project-seed repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
 Now do git remote -v and you should see listed somewhere.
 
 Okay so basically you have 3 things going on.
-There’s the original repo,  where we make issues and stuff. AKA “upstream”.
+There’s the uvicgse/project-seed repo,  where we make issues and stuff. AKA “upstream”.
 You have your forked repo, (which is your remote repo).  AKA “origin”.
 And lastly, you have your local repo.
 
 Each time you make a branch or commit it only does it in your local repo.
 When you push your commits, it gets pushed to your remote repo (your fork), which is known as “origin”.
 
-When you want to merge something into the original master, you need to go to your fork on GitHub, find your branch that you pushed, and make a pull request into the master of the original (uvicgse/project-seed) repo.
+When you want to merge something into the original master, you need to go to your fork on GitHub, find your branch that you pushed, and make a pull request into the master of the uvicgse/project-seed repo.
 
-Over time, other people’s work gets merged into the original repo (upstream).  You will want to regularly update your local repo (your computer) with these changes, and then also update your fork (your remote repo) with these changes.
+Over time, other people’s work gets merged into the uvicgse/project-seed repo (upstream).  You will want to regularly update your local repo (your computer) with these changes, and then also update your fork (your remote repo) with these changes.
 
 To do this, read this https://github.com/uvicgse/project-seed/wiki/Updating-Your-Repo-With-Changes
 
