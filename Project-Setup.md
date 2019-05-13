@@ -25,9 +25,9 @@ https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-an
 
 Now check your node version by doing “node -v”, it should be 6.11
 
-Log into GitHub and find Kelly’s repo kblincoe/VisualGit_SE701_2019_3 (which you should have been added to, provided you filled out the UPI form and accepted the GitHub invite in the email that Kelly sent).
+Log into GitHub and find the project-seed repo, uvicgse/project-seed (which you should have been added to, provided you filled out the UPI form and accepted the GitHub invite in the email).
 
-Fork repo by going to Kelly’s repo and clicking “Fork” (top-right)
+Fork repo by going to project-seed repo and clicking “Fork” (top-right)
 
 You should be automatically directed to your fork of the repo.
 
@@ -36,7 +36,7 @@ Go to your fork of the repo, click on “Clone or Download” and copy the link 
 Open your git terminal and type “git clone <paste link here>”
 It’s gonna clone now
 Ok when it’s one, cd into the repo folder
-```cd VisualGit_Victoria```
+```cd project-seed```
 Run 
 ```npm install```
 Run 
@@ -46,25 +46,24 @@ Run
 Run 
 ```npm start```
 When the application runs, the sign-in page will show.  Type in your GitHub credentials to see if it signs you in.
-Your local repo knows about your remote repo, and your remote repo knows about the original (Kelly’s) repo.  But your local repo doesn’t know about Kelly’s repo.  So in your git terminal, please do:
+Your local repo knows about your remote repo, and your remote repo knows about the original repo.  But your local repo doesn’t know about the original repo.  So in your git terminal, please do:
 ```
 git remote add upstream git@github.com:uvicgse/project-seed.git
 ```
-You can get the repo link by visiting Kelly’s repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
+You can get the repo link by visiting the original repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
 Now do git remote -v and you should see listed somewhere.
 
 Okay so basically you have 3 things going on.
-There’s Kelly’s repo,  where we make issues and stuff.  This is the original repo.  AKA “upstream”.
+There’s the original repo,  where we make issues and stuff. AKA “upstream”.
 You have your forked repo, (which is your remote repo).  AKA “origin”.
 And lastly, you have your local repo.
 
 Each time you make a branch or commit it only does it in your local repo.
 When you push your commits, it gets pushed to your remote repo (your fork), which is known as “origin”.
 
-When you one to merge something into Kelly’s master, you need to go to your fork on GitHub, find your branch that you pushed, and make a pull request into the master of the original (Kelly’s) repo.
+When you want to merge something into the original master, you need to go to your fork on GitHub, find your branch that you pushed, and make a pull request into the master of the original (uvicgse/project-seed) repo.
 
-Over time, other people’s work gets merged into Kelly’s repo (upstream).  You will want to regularly update your local repo (your computer) with these changes, and then also update your fork (your remote repo) with these changes.
+Over time, other people’s work gets merged into the original repo (upstream).  You will want to regularly update your local repo (your computer) with these changes, and then also update your fork (your remote repo) with these changes.
 
 To do this, read this https://github.com/uvicgse/project-seed/wiki/Updating-Your-Repo-With-Changes
 
-Trouble shooting and the setup of this project was done by Benny and Zain
