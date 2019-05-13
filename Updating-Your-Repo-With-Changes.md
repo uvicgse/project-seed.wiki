@@ -1,8 +1,8 @@
 Open up your Git terminal
-If you haven’t already, add the original repo as a remote (uvicgse/project-seed):
+If you haven’t already, add the uvicgse/project-seed repo as a remote (uvicgse/project-seed):
 git remote add upstream <repo link here>
 
-NOTE:  You can get the repo link by visiting the original repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
+NOTE:  You can get the repo link by visiting the uvicgse/project-seed repo on GitHub and click on “Clone or Download” and then copy the link. Probably better to get the SSH link if you have SSH working.
 
 Then, do this:
 ```
