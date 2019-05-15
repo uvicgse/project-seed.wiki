@@ -36,15 +36,18 @@ Go to your fork of the repo, click on “Clone or Download” and copy the link 
 Open your git terminal and type “git clone <paste link here>”
 It’s gonna clone now
 Ok when it’s one, cd into the repo folder
+
 ```cd project-seed```
+
 Run 
 ```npm install```
-Run 
-```npm install typescript-compiler```
-Run 
-```tsc```
+
+(Run 
+```npm install typescript-compiler``` - should run within npm install)
+
 Run 
 ```npm start```
+
 When the application runs, the sign-in page will show.  Type in your GitHub credentials to see if it signs you in.
 Your local repo knows about your remote repo, and your remote repo knows about the original repo.  But your local repo doesn’t know about the uvicgse/project-seed repo.  So in your git terminal, please do:
 ```
