@@ -46,7 +46,7 @@ Run
 ```npm install typescript-compiler``` - should run within npm install)
 
 Run 
-```npm start```
+```npm start``` (Windows) or ```npm run macstart``` (Mac)
 
 When the application runs, the sign-in page will show.  Type in your GitHub credentials to see if it signs you in.
 Your local repo knows about your remote repo, and your remote repo knows about the original repo.  But your local repo doesn’t know about the uvicgse/project-seed repo.  So in your git terminal, please do:
