@@ -25,7 +25,7 @@ https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-an
 
 Now check your node version by doing “node -v”, it should be 6.11
 
-Log into GitHub and find the project-seed repo, uvicgse/project-seed (which you should have been added to, provided you filled out the UPI form and accepted the GitHub invite in the email).
+Log into GitHub and find the project-seed repo, uvicgse/project-seed.
 
 Fork repo by going to the uvicgse/project-seed repo and clicking “Fork” (top-right)
 
